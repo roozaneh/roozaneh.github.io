@@ -155,12 +155,12 @@ function __lpRaf(fn, ms){
     "cta.dl":          ["دانلود کلاینت‌های ویتوری","Download V2Ray Clients"],
     "cta.plan":        ["انتخاب پلن دلخواه","Choose Your Plan"],
 
-    "hero.h1":         ['دسترسی آزاد<br>اختصاصی و بدون تحریم',
-                        'Free Access<br>Built for Everyone'],
-    "hero.sub":        ["با روزنه محدودیت‌ها را دور بزن؛ اینترنت پرسرعت با پینگ پایین برای گیمرها، دسترسی آزاد به سرویس‌های جهانی برای توسعه‌دهندگان، و آی‌پی اختصاصی پایدار.",
-                        "Bypass restrictions with Rozaneh: high-speed network with low ping for gamers, seamless access to global tools for developers, and stable dedicated IPs."],
-    "hero.note":       ["<b>اینترنت پایدار و بدون قطعی</b>؛ ابزاری برای آزادی دیجیتال.",
-                        "<b>Stable & fast connection</b>; unrestricted digital access."],
+    "hero.h1":         ['روزنه نت (<bdi>RoozanehNet</bdi>)<br>مرجع اینترنت آزاد، آی‌پی ثابت تمیز و تانل ملی نیم‌بها',
+                        'RoozanehNet<br>Clean Static IP &amp; Half-Price Iran Tunnel'],
+    "hero.sub":        ['سرویس تخصصی دسترسی پایدار و بدون فیلتر با سرورهای اختصاصی <b>هلند</b>، <b>انگلیس</b> و <b>تانل ملی ایران</b>؛ بهینه‌سازی‌شده برای تمام اپراتورهای موبایل و اینترنت ثابت ایران. پلتفرم تخصصی <a href="https://lookanet.app/" target="_blank" rel="noopener" style="color:#7cc0fa;text-decoration:underline;">لوکانِت (lookanet.app)</a> نیز جزئی از مجموعه روزنه نت است.',
+                        'Dedicated high-stability access with <b>Netherlands</b>, <b>UK</b>, and <b>Iran National Tunnel</b> servers, optimized for all Iranian mobile &amp; fixed ISPs. <a href="https://lookanet.app/" target="_blank" rel="noopener" style="color:#7cc0fa;text-decoration:underline;">LooKaNet (lookanet.app)</a> is also part of RoozanehNet.'],
+    "hero.note":       ['<b>آی‌پی ثابت تمیز، ضدنشت، بدون محدودیت کاربر هم‌زمان</b>؛ تست رایگان ۲ گیگابایتی ۴۸ ساعته و پشتیبانی ۲۴/۷.',
+                        '<b>Clean static IP, leak-free, unlimited concurrent devices</b>; 2GB 48-hour free trial &amp; 24/7 human support.'],
     "hero.asideAria":  ["نمای کیفیت و سرعت اتصال روزنه","Overview of Roozaneh connection quality and speed"],
     "ap.ttl":          ["کیفیت اتصال و شبکه","Network Quality & Status"],
     "ap.bal":          ["ترافیک","Traffic"],
@@ -228,7 +228,7 @@ function __lpRaf(fn, ms){
     "sim.sell":        ["تست رایگان","Free Trial"],
 
     "plan.h2":         ["پلن‌های اختصاصی <em>روزنه</em>", "Roozaneh <em>Dedicated Plans</em>"],
-    "plan.body":       ["پلن خود را بین بسته‌های حجمی یا مصرف آزاد انتخاب کنید؛ تمامی پلن‌ها بدون محدودیت در تعداد کاربر و دستگاه متصل هستند.", "Choose between volume or unlimited plans; all plans support up to 5 concurrent users seamlessly."],
+    "plan.body":       ["پلن خود را بین بسته‌های حجمی یا مصرف آزاد انتخاب کنید؛ تمامی پلن‌ها بدون محدودیت در تعداد کاربر و دستگاه متصل هستند.", "Choose between volume or Pay-As-You-Go plans; all plans support unlimited concurrent devices seamlessly."],
     "plan.params":     ["ویژگی‌های سرویس","Service Features"],
     "plan.fold":       ["تنظیم پارامترهای پلن","Adjust Plan Parameters"],
     "plan.opts":       ["گزینه‌های اشتراک","Subscription Options"],
@@ -243,12 +243,12 @@ function __lpRaf(fn, ms){
                         "Four simple steps from plan selection to stable connection. No hassle, full transparency."],
     "fp.tag1":         ["انتخاب یا تست","Choose or Test"],
     "fp.t1":           ["بسته دلخواهت را انتخاب کن (یا تست بگیر)","Pick your plan or get a free trial"],
-    "fp.d1":           ["بر اساس نیازت، بسته حجمی ماهانه یا مصرف آزاد (بدون تاریخ انقضا) را انتخاب کن. اگر هم قبل از پرداخت می‌خواهی کیفیت و پایداری شبکه را بسنجی، سهمیه تست رایگان ۲۴ ساعته در ربات تلگرام فعال است.",
-                        "Select a monthly volume package or Pay-As-You-Go credit with no expiry. Want to verify network stability first? A 24-hour free test quota is available in our Telegram bot."],
+    "fp.d1":           ["بر اساس نیازت، بسته حجمی ماهانه یا مصرف آزاد (بدون تاریخ انقضا) را انتخاب کن. اگر هم قبل از پرداخت می‌خواهی کیفیت و پایداری شبکه را بسنجی، سهمیه تست رایگان ۲ گیگابایتی ۴۸ ساعته در ربات تلگرام فعال است.",
+                        "Select a monthly volume package or Pay-As-You-Go credit with no expiry. Want to verify network stability first? A 2GB 48-hour free test quota is available in our Telegram bot."],
     "fp.tag2":         ["تحویل آنی","Instant Delivery"],
     "fp.t2":           ["لینک اتصال را در ربات تلگرام تحویل بگیر","Receive your connection link instantly"],
-    "fp.d2":           ["به محض انتخاب یا پرداخت، ربات تلگرام روزنه لینک سابسکریپشن اختصاصی شما را صادر می‌کند؛ بدون نیاز به معطلی در پی‌وی ادمین یا منتظر ماندن برای تایید دستی فاکتور.",
-                        "Upon plan selection, the automated bot generates your personal subscription link immediately — no waiting for manual approval or admin replies."],
+    "fp.d2":           ["تست رایگان ۲ گیگابایتی به‌صورت آنی و ۱۰۰٪ اتوماتیک تحویل داده می‌شود؛ برای پلن‌های پولی پس از ارسال فیش کارت‌به‌کارت، تایید در شیفت ۱۳:۰۰ تا ۰۳:۰۰ بامداد بین ۵ تا ۶۰ دقیقه (و در سایر ساعات ۳۰ دقیقه تا ۲–۳ ساعت) انجام می‌شود.",
+                        "The 2GB free trial is delivered instantly and automatically; paid card-to-card receipts are verified in 5–60 minutes during 13:00–03:00 IRST (30 min–3 hours off-shift)."],
     "fp.tag3":         ["اتصال در برنامه","Connect in App"],
     "fp.t3":           ["لینک را در برنامه دلخواهت وارد کن","Import the link into your preferred app"],
     "fp.d3":           ["لینک دریافتی را با یک کلیک در برنامه‌های استاندارد (v2rayNG یا Hiddify در اندروید، V2Box یا Streisand در آیفون، و v2rayN در ویندوز) کپی و وارد کن تا به لوکیشن‌های اختصاصی متصل شوی.",
@@ -257,8 +257,8 @@ function __lpRaf(fn, ms){
     "fp.t4":           ["استعلام لحظه‌ای حجم و تمدید بدون سوخت اعتبار","Real-time usage check & rollover renewal"],
     "fp.d4":           ["در هر لحظه حجم باقی‌مانده و وضعیت اتصال را داخل ربات ببین. در روزنه با ثبت تمدید، باقیمانده حجم دوره قبلی نمی‌سوزد و به بسته جدید منتقل می‌شود؛ پشتیبانی هم در ربات همیشه در دسترس است.",
                         "Check remaining traffic anytime in the bot. When you renew, leftover data never expires and rolls over to your next subscription."],
-    "fp.note":         ["💡 برای شروع تست رایگان ۲۴ ساعته یا دریافت سریع اشتراک، کافیست وارد ربات تلگرام <b>@RoozanehNetBot</b> شوید.",
-                        "💡 To get your 24-hour free trial or subscription, simply open our Telegram bot <b>@RoozanehNetBot</b>."],
+    "fp.note":         ["💡 برای شروع تست رایگان ۲ گیگابایتی (۴۸ ساعته) یا دریافت سریع اشتراک، کافیست وارد ربات تلگرام <b>@RoozanehNetBot</b> شوید.",
+                        "💡 To get your 2GB 48-hour free trial or subscription, simply open our Telegram bot <b>@RoozanehNetBot</b>."],
     "an.h2":           ["<em>پایداری بی‌نظیر</em> و پینگ پایین؛<br>فراتر از یک فیلترشکن معمولی", "<em>Unrivaled Stability</em> & Low Ping,<br>More than a standard VPN"],
     "an.body":         ["روزنه با بهره‌گیری از سرورهای اختصاصی و تانل مستقیم به هلند و انگلستان، ترافیکی ۱:۱ و پایدار را حتی در شدیدترین اختلالات اینترنت بین‌الملل و نت ملی فراهم می‌کند. مناسب برای گیمرهای حساس به پینگ، توسعه‌دهندگان، و کاربرانی که به آی‌پی اختصاصی پایدار نیاز دارند.", "Roozaneh utilizes dedicated servers with direct tunneling to Netherlands and the UK, delivering stable 1:1 traffic even during heavy international or national filtering. Ideal for low-ping gamers, developers, and users requiring a stable dedicated IP."],
     "an.order":        ["سرور اختصاصی","Dedicated Server"],
@@ -343,8 +343,8 @@ function __lpRaf(fn, ms){
     "dl.alt":          ["راهنمای اتصال روزنه نت","Roozaneh Network Connection Guide"],
     "band.t":          ['اینترنت بدون مرز، پرسرعت و امن با روزنه','Borderland-free, High-speed & Secure Internet with Roozaneh'],
 
-    "ftr.about":       ["روزنه نت، ارائه‌دهنده سرویس‌های اختصاصی عبور از فیلترینگ و تحریم با پایداری حداکثری، آی‌پی تمیز و پشتیبانی ۲۴ ساعته.",
-                        "Roozaneh Network provides dedicated, stable anti-censorship and anti-sanction VPN services with clean IPs and 24/7 technical support."],
+    "ftr.about":       ["روزنه نت (RoozanehNet)؛ مرجع اینترنت آزاد، آی‌پی ثابت تمیز و تانل ملی نیم‌بها با سرورهای هلند، انگلیس و تانل ایران. پلتفرم لوکانِت (lookanet.app) جزئی از مجموعه روزنه نت است.",
+                        "RoozanehNet provides clean static IPs, anti-filter VLESS Reality &amp; xhttp configs, and half-price Iran national tunnels (NL &amp; UK). LooKaNet (lookanet.app) is part of RoozanehNet."],
     "ftr.product":     ["سرویس‌ها","Services"],
     "ftr.sim":         ["تست رایگان ۲ گیگابایت","2GB Free Trial"],
     "ftr.journal":     ["راهنمای اتصال","Connection Guide"],
@@ -711,43 +711,46 @@ function __lpRaf(fn, ms){
   var ROZ_FEATURES = [
     {
       emoji: '⚡',
-      title: ['سرعت و پایداری شبکه', 'High Speed & Stability'],
-      desc: ['اتصال روان بدون لودینگ با ترافیک واقعی ۱:۱', 'Smooth connection with true 1:1 traffic']
+      title: ['تانل ملی نیم‌بها تا یک‌سوم', 'Half-Price Iran Tunnel'],
+      desc: ['ثبت‌شده در سامانه لینک ایرانی با سرعت و پایداری بالا', 'Registered domestic tunnel with 1/2 to 1/3 traffic billing']
     },
     {
       emoji: '🌍',
       title: ['لوکیشن‌های اختصاصی', 'Dedicated Locations'],
-      desc: ['<span class="flag-pill">🇬🇧 انگلیس</span> <span class="flag-pill">🇳🇱 هلند</span> <span class="flag-pill iran">🇮🇷 تانل ایران</span>',
-             '<span class="flag-pill">🇬🇧 UK</span> <span class="flag-pill">🇳🇱 Netherlands</span> <span class="flag-pill iran">🇮🇷 Iran Tunnel</span>']
+      desc: ['<span class="flag-pill">🇳🇱 هلند</span> <span class="flag-pill">🇬🇧 انگلیس</span> <span class="flag-pill iran">🇮🇷 تانل ملی</span>',
+             '<span class="flag-pill">🇳🇱 Netherlands</span> <span class="flag-pill">🇬🇧 UK</span> <span class="flag-pill iran">🇮🇷 Iran Tunnel</span>']
     },
     {
       emoji: '🛡️',
-      title: ['ضد نشت DNS و IP', 'DNS & IP Leak Protection'],
-      desc: ['آی‌پی تمیز و پایدار بدون نشت', 'Clean and stable dedicated IP with zero leaks']
+      title: ['آی‌پی ثابت تمیز و ضدنشت', 'Clean Static IP &amp; Anti-Leak'],
+      desc: ['بدون نشت IP/DNS، ضدتبلیغات و ضد فیشینگ روی همه پلن‌ها', 'Zero IP/DNS leaks, ad-block &amp; anti-phishing on all plans']
     },
     {
       emoji: '🤖',
-      title: ['سازگار با انواع هوش مصنوعی', 'AI Compatible'],
-      desc: ['دسترسی بدون تحریم به ChatGPT و Claude', 'Unrestricted access to ChatGPT & Claude']
+      title: ['سازگار با هوش مصنوعی و ترید', 'AI &amp; Trading Ready'],
+      desc: ['دسترسی پایدار به ChatGPT، Gemini، یوتیوب و صرافی‌ها', 'Unrestricted access to ChatGPT, Gemini, YouTube &amp; exchanges']
     },
     {
       emoji: '📱',
-      title: ['بدون محدودیت کاربر', 'Unlimited Users'],
-      desc: ['اتصال همزمان انواع گوشی، لپ‌تاپ و تبلت', 'Concurrent connection for phones, laptops & tablets']
+      title: ['بدون محدودیت کاربر هم‌زمان', 'Unlimited Concurrent Devices'],
+      desc: ['انتقال ۱۰۰٪ حجم باقیمانده (Data Rollover) هنگام تمدید', '100% Data Rollover on renewal across all OS platforms']
     },
     {
       emoji: '🤝',
-      title: ['ضمانت کیفیت و پشتیبانی', 'Guarantee & Support'],
-      desc: ['پشتیبانی ۲۴/۷ + تضمین بازگشت کامل وجه', '24/7 support + full money-back guarantee']
+      title: ['ضمانت ۲۴ ساعته و پشتیبانی ۲۴/۷', '24h Guarantee &amp; 24/7 Support'],
+      desc: ['عودت کامل وجه در ۲۴ ساعت اول در صورت عدم اتصال پس از بررسی', 'Full 24h money-back guarantee &amp; 24/7 @RoozanehHelp']
     }
   ];
 
+  var _lastGrowEn = null;
   function paintGrowth(){
     var box = document.getElementById('lp-grow');
     var grid = document.getElementById('lp-grow-grid');
     if(!box || !grid) return;
     box.style.display = '';
     var en = isEn();
+    if(_lastGrowEn === en && grid.children.length > 0) return;
+    _lastGrowEn = en;
     
     grid.style.display = 'grid';
     grid.style.gridTemplateColumns = 'repeat(2, minmax(0, 1fr))';
@@ -836,9 +839,18 @@ function __lpRaf(fn, ms){
   }
   function isEn(){ return document.documentElement.getAttribute('lang') === 'en'; }
 
+  var _lastBuildKey = '';
   function build(){
     var sizesEl = document.getElementById('pk-sizes');
     if(!sizesEl) return;
+    var bKey = mode + '|' + (isEn() ? 'en' : 'fa');
+    if(_lastBuildKey === bKey && sizesEl.children.length > 0){
+      Array.prototype.forEach.call(sizesEl.querySelectorAll('.pk-size'), function(b){
+        b.classList.toggle('on', b.getAttribute('data-id') === cur && !csz);
+      });
+      return;
+    }
+    _lastBuildKey = bKey;
     sizesEl.innerHTML = '';
     PLANS.filter(function(pl){
       return (mode === 'two' ? pl.two : pl.real) > 0;
@@ -858,6 +870,7 @@ function __lpRaf(fn, ms){
         (isPop ? '<span class="pop">'+(isEn()?'Popular':'محبوب')+'</span>' : '');
       b.addEventListener('click', function(){
         cur = pl.id; csz = 0; build(); paint();
+        if(typeof window.clarity === 'function') window.clarity('event', 'plan_size_select');
       });
       sizesEl.appendChild(b);
     });
@@ -887,6 +900,7 @@ function __lpRaf(fn, ms){
     b.classList.add('on');
     mode = b.getAttribute('data-mode');
     build(); paint();
+    if(typeof window.clarity === 'function') window.clarity('event', 'plan_mode_select');
   });
 
   ['p1','p2','p3','p4','p5'].forEach(function(id){
@@ -1016,12 +1030,6 @@ function __lpRaf(fn, ms){
   /* ===== CUSTOM PLAN SIZE END ===== */
 
   build(); paint();
-  setInterval(function(){
-    var el = document.getElementById('pk-sizes');
-    if(el && el.children.length === 0){
-      build(); paint();
-    }
-  }, 150);
 })();
 
 
@@ -1358,8 +1366,5 @@ function __lpRaf(fn, ms){
   new MutationObserver(soon).observe(document.documentElement, { attributes:true, attributeFilter:['lang'] });
   var ci = document.getElementById('pk-cs-in'); if(ci) ci.addEventListener('input', soon);
   render();
-  setInterval(function(){
-    render();
-  }, 300);
 })();
 /* ===== LPV END ===== */
