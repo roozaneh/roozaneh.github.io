@@ -157,8 +157,8 @@ function __lpRaf(fn, ms){
 
     "hero.h1":         ['روزنه نت (<bdi>RoozanehNet</bdi>)<br>مرجع اینترنت آزاد، آی‌پی ثابت تمیز و تانل ملی نیم‌بها',
                         'RoozanehNet<br>Clean Static IP &amp; Half-Price Iran Tunnel'],
-    "hero.sub":        ['سرویس تخصصی دسترسی پایدار و بدون فیلتر با سرورهای اختصاصی <b>هلند</b>، <b>انگلیس</b> و <b>تانل ملی ایران</b>؛ بهینه‌سازی‌شده برای تمام اپراتورهای موبایل و اینترنت ثابت ایران. پلتفرم تخصصی <a href="https://lookanet.app/" target="_blank" rel="noopener" style="color:#7cc0fa;text-decoration:underline;">لوکانِت (lookanet.app)</a> نیز جزئی از مجموعه روزنه نت است.',
-                        'Dedicated high-stability access with <b>Netherlands</b>, <b>UK</b>, and <b>Iran National Tunnel</b> servers, optimized for all Iranian mobile &amp; fixed ISPs. <a href="https://lookanet.app/" target="_blank" rel="noopener" style="color:#7cc0fa;text-decoration:underline;">LooKaNet (lookanet.app)</a> is also part of RoozanehNet.'],
+    "hero.sub":        ['سرویس تخصصی دسترسی پایدار و بدون فیلتر با سرورهای اختصاصی <b>هلند</b>، <b>انگلیس</b> و <b>تانل ملی ایران</b>؛ بهینه‌سازی‌شده برای تمام اپراتورهای موبایل و اینترنت ثابت ایران. پورتال تخصصی <a href="https://roozaneh.pages.dev/" target="_blank" rel="noopener" style="color:#7cc0fa;text-decoration:underline;">آموزش و عیب‌یابی روزنه نت (roozaneh.pages.dev)</a> نیز متصل به همین زیرساخت است.',
+                        'Dedicated high-stability access with <b>Netherlands</b>, <b>UK</b>, and <b>Iran National Tunnel</b> servers, optimized for all Iranian mobile &amp; fixed ISPs. <a href="https://roozaneh.pages.dev/" target="_blank" rel="noopener" style="color:#7cc0fa;text-decoration:underline;">RoozanehNet Portal (roozaneh.pages.dev)</a> is also part of RoozanehNet.'],
     "hero.note":       ['<b>آی‌پی ثابت تمیز، ضدنشت، بدون محدودیت کاربر هم‌زمان</b>؛ تست رایگان ۲ گیگابایتی ۴۸ ساعته و پشتیبانی ۲۴/۷.',
                         '<b>Clean static IP, leak-free, unlimited concurrent devices</b>; 2GB 48-hour free trial &amp; 24/7 human support.'],
     "hero.asideAria":  ["نمای کیفیت و سرعت اتصال روزنه","Overview of Roozaneh connection quality and speed"],
@@ -343,8 +343,8 @@ function __lpRaf(fn, ms){
     "dl.alt":          ["راهنمای اتصال روزنه نت","Roozaneh Network Connection Guide"],
     "band.t":          ['اینترنت بدون مرز، پرسرعت و امن با روزنه','Borderland-free, High-speed & Secure Internet with Roozaneh'],
 
-    "ftr.about":       ["روزنه نت (RoozanehNet)؛ مرجع اینترنت آزاد، آی‌پی ثابت تمیز و تانل ملی نیم‌بها با سرورهای هلند، انگلیس و تانل ایران. پلتفرم لوکانِت (lookanet.app) جزئی از مجموعه روزنه نت است.",
-                        "RoozanehNet provides clean static IPs, anti-filter VLESS Reality &amp; xhttp configs, and half-price Iran national tunnels (NL &amp; UK). LooKaNet (lookanet.app) is part of RoozanehNet."],
+    "ftr.about":       ["روزنه نت (RoozanehNet)؛ مرجع اینترنت آزاد، آی‌پی ثابت تمیز و تانل ملی نیم‌بها با سرورهای هلند، انگلیس و تانل ایران. پلتفرم پورتال روزنه نت (roozaneh.pages.dev) جزئی از مجموعه روزنه نت است.",
+                        "RoozanehNet provides clean static IPs, anti-filter VLESS Reality &amp; xhttp configs, and half-price Iran national tunnels (NL &amp; UK). RoozanehNet Portal (roozaneh.pages.dev) is part of RoozanehNet."],
     "ftr.product":     ["سرویس‌ها","Services"],
     "ftr.sim":         ["تست رایگان ۲ گیگابایت","2GB Free Trial"],
     "ftr.journal":     ["راهنمای اتصال","Connection Guide"],
