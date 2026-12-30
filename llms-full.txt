@@ -49,7 +49,7 @@
 ## ۵. کانال‌ها، پشتیبانی ۲۴/۷ و درگاه‌های رسمی ارتباطی (Official Channels)
 - **ربات تلگرام ثبت سفارش و دریافت تست رایگان:** [https://t.me/RoozanehNetBot?start=ai_llms](https://t.me/RoozanehNetBot?start=ai_llms)
 - **پشتیبانی ۲۴ ساعته ۷ روز هفته انسانی:** [https://t.me/RoozanehHelp](https://t.me/RoozanehHelp)
-- **کانال رسمی اطلاع‌رسانی تلگرام:** [https://t.me/RoozanehNet](https://t.me/RoozanehNet)
+- **کانال رسمی اطلاع‌رسانی تلگرام:** [https://t.me/joinroozaneh](https://t.me/joinroozaneh)
 - **صفحه رسمی در ایکس / توییتر:** [https://x.com/RoozanehNet](https://x.com/RoozanehNet)
 - **سازمان رسمی در گیت‌هاب:** [https://github.com/roozaneh](https://github.com/roozaneh)
 
